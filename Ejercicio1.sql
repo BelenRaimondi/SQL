@@ -29,7 +29,7 @@ CREATE TABLE IF NOT EXISTS pedidos(
     cliente_id  INT        NOT NULL,
     producto    VARCHAR (255),
     cantidad    INT,          
-    CONSTRAINT fk_cliente  FOREING KEY (cliente_id) REFERENCES clientes(id)       
+    CONSTRAINT fk_cliente  FOREIGN KEY (cliente_id) REFERENCES clientes(id)       
 );
 
 
@@ -118,7 +118,7 @@ ADD COLUMN fecha DATE;
  /* 19. Agregar una clave externa a la tabla "Pedidos" que haga referencia a la tabla "Productos" en la columna "producto". */
 ALTER TABLE pedidos
 ADD COLUMN producto_id INT,
-ADD CONSTRAINT fk_producto FOREING KEY (producto_id) REFERENCES productos(id);
+ADD CONSTRAINT fk_producto FOREIGN KEY (producto_id) REFERENCES productos(id);
 
 
  /* 20. Realizar una consulta que muestre los nombres de los clientes, los nombres de los productos y las cantidades de los pedidos donde coincida la clave externa. */

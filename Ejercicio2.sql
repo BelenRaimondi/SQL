@@ -47,7 +47,7 @@ VALUES
 /* 3. Crea una foreign key en la tabla "Usuarios" que se relacione con la columna "id" de la tabla "Ciudades".*/
 ALTER TABLE usuarios
 ADD COLUMN cuidad_id INT,
-ADD CONSTRAINT fk_ciudad FOREING KEY (ciudad_id) REFERENCES Ciudades(id);
+ADD CONSTRAINT fk_ciudad FOREIGN KEY (ciudad_id) REFERENCES Ciudades(id);
 
 
 /* 4. Realiza una consulta que muestre los nombres de los usuarios junto con el nombre de su ciudad y país (utiliza un LEFT JOIN).*/
